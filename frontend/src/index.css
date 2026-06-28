@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f3eefe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Google Forms-like container and typography tweaks */
+.forms-root {
+  padding: 40px 16px;
+}
+
+.google-form-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(60,64,67,0.08);
+}
+
+.google-form-header {
+  background: linear-gradient(180deg,#5b06ef 0,#5b06ef 100%);
+  height: 10px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.small-muted { color: #5f6368; font-size: 13px }
+
+.form-input-box { border-radius: 8px; padding: 14px; min-height: 56px }
+
+.file-add-btn { border-radius:4px; padding:8px 12px; border:1px solid #dadce0; background:#fff; display:inline-flex; align-items:center; gap:8px }
+
+.file-hint { color:#5f6368; font-size:12px }
+
+.user-account-line { font-size:14px; color:#202124 }
